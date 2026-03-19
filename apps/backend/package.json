@@ -1,0 +1,38 @@
+{
+  "name": "marketplace-backend",
+  "version": "1.0.0",
+  "description": "Medusa.js v2 multi-vendor marketplace backend",
+  "scripts": {
+    "build": "medusa build",
+    "start": "medusa start",
+    "dev": "medusa develop",
+    "seed": "medusa exec ./scripts/seed.ts",
+    "db:setup": "medusa db:setup",
+    "db:migrate": "medusa db:migrate"
+  },
+  "dependencies": {
+    "@medusajs/medusa": "^2.6.0",
+    "@medusajs/framework": "^2.6.0",
+    "@medusajs/core-flows": "^2.6.0",
+    "@medusajs/cli": "^2.6.0",
+    "@medusajs/file-s3": "^2.6.0",
+    "@medusajs/payment-stripe": "^2.6.0",
+    "@medusajs/notification-sendgrid": "^2.6.0",
+    "stripe": "^15.0.0",
+    "multer": "^1.4.5-lts.1",
+    "csv-parse": "^5.5.5",
+    "xlsx": "^0.18.5",
+    "pg": "^8.11.3",
+    "resend": "^3.2.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.5",
+    "@types/multer": "^1.4.11",
+    "@types/pg": "^8.11.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

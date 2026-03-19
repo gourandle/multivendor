@@ -1,0 +1,20 @@
+{
+  "name": "marketplace",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "dev:backend": "yarn workspace marketplace-backend dev",
+    "dev:storefront": "yarn workspace marketplace-storefront dev",
+    "dev:vendor": "yarn workspace marketplace-vendor-dashboard dev"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20",
+    "yarn": ">=1.22"
+  }
+}

@@ -1,0 +1,4 @@
+title,sku,price,stock_quantity,description,category,weight_grams,image_url
+"Example T-Shirt",TSHIRT-001,19.99,50,"A comfortable cotton t-shirt","Clothing",250,"https://example.com/tshirt.jpg"
+"Coffee Mug",MUG-001,12.99,100,"Ceramic 350ml coffee mug","Kitchen",400,""
+"Notebook A5",NB-001,7.99,200,"A5 lined notebook 200 pages","Stationery",180,""
